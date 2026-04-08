@@ -47,3 +47,27 @@ next-env.d.ts
 
 # Local temp files
 temp/
+
+# AI Agent configs (template-specific, not needed in clone output)
+.aider.conf.yml
+.amazonq/
+.augment/
+.claude/
+.codex/
+.continue/
+.cursor/
+.gemini/
+.opencode/
+.windsurf/
+.windsurfrules
+.clinerules
+CLAUDE.md
+GEMINI.md
+
+# Package lock (regenerated on install)
+package-lock.json
+
+# Large media files
+public/videos/
+*.mp4
+

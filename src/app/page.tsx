@@ -1,9 +1,27 @@
+import { Header } from "@/components/Header";
+import { HeroSection } from "@/components/HeroSection";
+import { WelcomeSection } from "@/components/WelcomeSection";
+import { CollectionsSection } from "@/components/CollectionsSection";
+import { PartnersSection } from "@/components/PartnersSection";
+import { SuramyaSection } from "@/components/SuramyaSection";
+import { ConsultationSection } from "@/components/ConsultationSection";
+import { InstagramSection } from "@/components/InstagramSection";
+import { Footer } from "@/components/Footer";
+
 export default function Home() {
   return (
-    <main className="flex min-h-screen items-center justify-center">
-      <p className="text-muted-foreground">
-        Clone target not yet built. Run <code className="font-mono text-foreground">/clone-website</code> to start.
-      </p>
-    </main>
+    <>
+      <Header />
+      <main>
+        <HeroSection />
+        <WelcomeSection />
+        <CollectionsSection />
+        <PartnersSection />
+        <SuramyaSection />
+        <ConsultationSection />
+        <InstagramSection />
+      </main>
+      <Footer />
+    </>
   );
 }

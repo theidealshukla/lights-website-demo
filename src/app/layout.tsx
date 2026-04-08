@@ -1,20 +1,41 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Roboto, Poppins } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const roboto = Roboto({
+  variable: "--font-roboto",
   subsets: ["latin"],
+  weight: ["300", "400", "500", "700"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const poppins = Poppins({
+  variable: "--font-poppins",
   subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
 });
 
 export const metadata: Metadata = {
-  title: "Website Clone",
-  description: "Pixel-perfect website clone",
+  title: "Premium and Luxury Lighting Solutions For Modern Homes | Luminarya Lites",
+  description:
+    "At Luminarya Lites, we are passionate about transforming spaces with the power of light. With a legacy spanning four generations, we bring unmatched expertise and a commitment to excellence in every lighting solution.",
+  keywords: [
+    "luxury lighting",
+    "premium lighting",
+    "chandelier",
+    "modern homes",
+    "Luminarya Lites",
+    "lighting solutions",
+    "Turkish lights",
+    "home decor",
+  ],
+  openGraph: {
+    title: "Premium and Luxury Lighting Solutions For Modern Homes | Luminarya Lites",
+    description:
+      "Bringing Radiant Luminance To Your Homes. Premium Luxury Lighting Solutions with a legacy spanning four generations.",
+    url: "https://luminaryalites.com",
+    siteName: "Luminarya Lites",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
@@ -25,9 +46,11 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${roboto.variable} ${poppins.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col bg-black text-white">
+        {children}
+      </body>
     </html>
   );
 }
